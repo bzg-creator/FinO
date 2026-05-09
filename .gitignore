@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Secrets — NEVER commit
+.env
+*.env
+
+# Node / React
+node_modules/
+dist/
+build/
+.vite/
+
+# ML large files
+ml/models/*.pkl
+ml/models/*.pt
+*.csv
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/

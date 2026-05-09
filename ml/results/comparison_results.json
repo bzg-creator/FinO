@@ -1,0 +1,94 @@
+{
+  "Binary": {
+    "Synthetic": {
+      "Logistic Regression": {
+        "Accuracy": 0.9067,
+        "F1": 0.8936,
+        "CV": 0.93
+      },
+      "KNN": {
+        "Accuracy": 0.9033,
+        "F1": 0.8892,
+        "CV": 0.9117
+      },
+      "Random Forest": {
+        "Accuracy": 0.92,
+        "F1": 0.911,
+        "CV": 0.9392
+      },
+      "XGBoost": {
+        "Accuracy": 0.91,
+        "F1": 0.9025,
+        "CV": 0.9267
+      }
+    },
+    "Real": {
+      "Logistic Regression": {
+        "Accuracy": 0.9192,
+        "F1": 0.9203,
+        "CV": 0.9264
+      },
+      "KNN": {
+        "Accuracy": 0.9209,
+        "F1": 0.9211,
+        "CV": 0.9265
+      },
+      "Random Forest": {
+        "Accuracy": 0.929,
+        "F1": 0.9306,
+        "CV": 0.9338
+      },
+      "XGBoost": {
+        "Accuracy": 0.9273,
+        "F1": 0.9284,
+        "CV": 0.9299
+      }
+    }
+  },
+  "Multiclass": {
+    "Synthetic": {
+      "Logistic Regression": {
+        "Accuracy": 0.1481,
+        "F1": 0.1441,
+        "CV": 0.1477
+      },
+      "KNN": {
+        "Accuracy": 0.1343,
+        "F1": 0.131,
+        "CV": 0.1663
+      },
+      "Random Forest": {
+        "Accuracy": 0.125,
+        "F1": 0.1241,
+        "CV": 0.1581
+      },
+      "XGBoost": {
+        "Accuracy": 0.0972,
+        "F1": 0.0949,
+        "CV": 0.1523
+      }
+    },
+    "Real": {
+      "Logistic Regression": {
+        "Accuracy": 0.3899,
+        "F1": 0.2797,
+        "CV": 0.3894
+      },
+      "KNN": {
+        "Accuracy": 0.3255,
+        "F1": 0.3092,
+        "CV": 0.3287
+      },
+      "Random Forest": {
+        "Accuracy": 0.3865,
+        "F1": 0.3651,
+        "CV": 0.3832
+      },
+      "XGBoost": {
+        "Accuracy": 0.3841,
+        "F1": 0.3457,
+        "CV": 0.3848
+      }
+    }
+  }
+}
